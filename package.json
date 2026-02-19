@@ -1,0 +1,50 @@
+{
+  "name": "invoice-management-service",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "express": "^4",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "start:live": "cds watch --profile live",
+    "watch-invoice-monitor-ui": "cds watch --open invoicemonitorui/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/invoice-monitor-ui"
+  ],
+  "cds": {
+    "requires": {
+      "ZVDTEST_BUSINESSPARTNER": {
+        "kind": "odata",
+        "model": "srv/external/ZVDTEST_BUSINESSPARTNER",
+        "csrf": true,
+        "csrfInBatch": true,
+        "[production]": {
+          "credentials": {
+            "destination": "S4HANA",
+            "path": "/sap/opu/odata4/sap/zvd_bupa_v4ui/srvd/sap/zvdtest_businesspartner/0001/"
+          }
+        },
+        "[live]": {
+          "credentials": {
+            "destination": "S4HANA",
+            "path": "/sap/opu/odata4/sap/zvd_bupa_v4ui/srvd/sap/zvdtest_businesspartner/0001/"
+          }
+        }
+      }
+    }
+  }
+}

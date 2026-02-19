@@ -1,0 +1,6 @@
+BusinessPartnerUUID;BusinessPartner;CompanyName;EmailAddress;PhoneNumber;BuPaApprovalStatus
+1d331dae-8042-1fd0-ad99-978aa65c7410;100000000;Tech Vendor Corp;vendor1@example.com;555-0001;X
+1d331dae-8042-1fd0-ad99-978aa65c9410;100000001;Global Supplies Ltd;vendor2@example.com;555-0002;X
+1d331dae-8042-1fd0-ad99-978aa65cb410;100000002;Consulting Partners Inc;vendor3@example.com;555-0003;X
+1d331dae-8042-1fd0-ad99-978aa65cd410;100000003;Manufacturing Solutions;vendor4@example.com;555-0004;X
+1d331dae-8042-1fd0-ad99-978aa65cf410;100000004;Office Equipment Co;vendor5@example.com;555-0005;X
